@@ -1,0 +1,12 @@
+# BloomLens Earth Engine API Requirements
+
+# Core dependencies
+earthengine-api>=0.1.380
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+python-dotenv>=1.0.0
+
+# Optional: for enhanced functionality
+redis>=5.0.0  # For caching
+requests>=2.31.0  # For HTTP requests
+pydantic>=2.5.0  # For data validation
